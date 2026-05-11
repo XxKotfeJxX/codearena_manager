@@ -1,0 +1,363 @@
+{
+  "participants": [
+    {
+      "id": 1,
+      "first_name": "Olena",
+      "last_name": "Kovalenko",
+      "telegram": "@olena_k",
+      "skill_level": "Middle",
+      "status": "Finalist",
+      "group_id": 1,
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "first_name": "Dmytro",
+      "last_name": "Shevchenko",
+      "telegram": "@dmytro_s",
+      "skill_level": "Senior",
+      "status": "Finalist",
+      "group_id": 2,
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "first_name": "Iryna",
+      "last_name": "Bondar",
+      "telegram": "@iryna_b",
+      "skill_level": "Junior",
+      "status": "Finalist",
+      "group_id": 3,
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "first_name": "Taras",
+      "last_name": "Melnyk",
+      "telegram": "@taras_m",
+      "skill_level": "Middle",
+      "status": "Active",
+      "group_id": 1,
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "first_name": "Maria",
+      "last_name": "Tkachenko",
+      "telegram": "@maria_t",
+      "skill_level": "Beginner",
+      "status": "Active",
+      "group_id": 2,
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "first_name": "Bohdan",
+      "last_name": "Kravets",
+      "telegram": "@bohdan_k",
+      "skill_level": "Junior",
+      "status": "Active",
+      "group_id": 3,
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "first_name": "Sofiia",
+      "last_name": "Honchar",
+      "telegram": "@sofiia_h",
+      "skill_level": "Middle",
+      "status": "Active",
+      "group_id": 1,
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "first_name": "Artem",
+      "last_name": "Polishchuk",
+      "telegram": "@artem_p",
+      "skill_level": "Senior",
+      "status": "Active",
+      "group_id": 2,
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "first_name": "Kateryna",
+      "last_name": "Lysenko",
+      "telegram": "@katia_l",
+      "skill_level": "Junior",
+      "status": "Active",
+      "group_id": 3,
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "first_name": "Mykola",
+      "last_name": "Hrytsenko",
+      "telegram": "@mykola_g",
+      "skill_level": "Middle",
+      "status": "Eliminated",
+      "group_id": 1,
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "first_name": "Alina",
+      "last_name": "Marchenko",
+      "telegram": "@alina_m",
+      "skill_level": "Junior",
+      "status": "Disqualified",
+      "group_id": null,
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "first_name": "Roman",
+      "last_name": "Savchuk",
+      "telegram": "@roman_s",
+      "skill_level": "Beginner",
+      "status": "Active",
+      "group_id": 3,
+      "notes": ""
+    }
+  ],
+  "rounds": [
+    {
+      "id": 1,
+      "name": "Warmup Pixels",
+      "difficulty": "Easy",
+      "duration_minutes": 30,
+      "status": "Finished",
+      "description": ""
+    },
+    {
+      "id": 2,
+      "name": "Responsive Rush",
+      "difficulty": "Medium",
+      "duration_minutes": 45,
+      "status": "Finished",
+      "description": ""
+    },
+    {
+      "id": 3,
+      "name": "Chaos Landing",
+      "difficulty": "Chaos",
+      "duration_minutes": 60,
+      "status": "Active",
+      "description": ""
+    }
+  ],
+  "scores": [
+    {
+      "id": 1,
+      "participant_id": 1,
+      "round_id": 1,
+      "visual_match": 17,
+      "html_structure": 16,
+      "css_quality": 15,
+      "responsiveness": 16,
+      "speed": 15,
+      "penalty": 1,
+      "total_score": 78,
+      "comment": ""
+    },
+    {
+      "id": 2,
+      "participant_id": 2,
+      "round_id": 1,
+      "visual_match": 16,
+      "html_structure": 17,
+      "css_quality": 16,
+      "responsiveness": 15,
+      "speed": 16,
+      "penalty": 2,
+      "total_score": 78,
+      "comment": ""
+    },
+    {
+      "id": 3,
+      "participant_id": 3,
+      "round_id": 1,
+      "visual_match": 15,
+      "html_structure": 15,
+      "css_quality": 16,
+      "responsiveness": 16,
+      "speed": 14,
+      "penalty": 1,
+      "total_score": 75,
+      "comment": ""
+    },
+    {
+      "id": 4,
+      "participant_id": 4,
+      "round_id": 1,
+      "visual_match": 14,
+      "html_structure": 14,
+      "css_quality": 13,
+      "responsiveness": 14,
+      "speed": 13,
+      "penalty": 1,
+      "total_score": 67,
+      "comment": ""
+    },
+    {
+      "id": 5,
+      "participant_id": 5,
+      "round_id": 1,
+      "visual_match": 12,
+      "html_structure": 13,
+      "css_quality": 12,
+      "responsiveness": 13,
+      "speed": 12,
+      "penalty": 0,
+      "total_score": 62,
+      "comment": ""
+    },
+    {
+      "id": 6,
+      "participant_id": 1,
+      "round_id": 2,
+      "visual_match": 18,
+      "html_structure": 17,
+      "css_quality": 17,
+      "responsiveness": 18,
+      "speed": 16,
+      "penalty": 1,
+      "total_score": 85,
+      "comment": ""
+    },
+    {
+      "id": 7,
+      "participant_id": 2,
+      "round_id": 2,
+      "visual_match": 17,
+      "html_structure": 18,
+      "css_quality": 17,
+      "responsiveness": 17,
+      "speed": 17,
+      "penalty": 1,
+      "total_score": 85,
+      "comment": ""
+    },
+    {
+      "id": 8,
+      "participant_id": 3,
+      "round_id": 2,
+      "visual_match": 16,
+      "html_structure": 16,
+      "css_quality": 17,
+      "responsiveness": 17,
+      "speed": 16,
+      "penalty": 1,
+      "total_score": 81,
+      "comment": ""
+    },
+    {
+      "id": 9,
+      "participant_id": 8,
+      "round_id": 2,
+      "visual_match": 15,
+      "html_structure": 16,
+      "css_quality": 15,
+      "responsiveness": 14,
+      "speed": 15,
+      "penalty": 2,
+      "total_score": 73,
+      "comment": ""
+    },
+    {
+      "id": 10,
+      "participant_id": 9,
+      "round_id": 2,
+      "visual_match": 14,
+      "html_structure": 15,
+      "css_quality": 14,
+      "responsiveness": 15,
+      "speed": 14,
+      "penalty": 1,
+      "total_score": 71,
+      "comment": ""
+    },
+    {
+      "id": 11,
+      "participant_id": 1,
+      "round_id": 3,
+      "visual_match": 18,
+      "html_structure": 18,
+      "css_quality": 17,
+      "responsiveness": 18,
+      "speed": 17,
+      "penalty": 2,
+      "total_score": 86,
+      "comment": ""
+    },
+    {
+      "id": 12,
+      "participant_id": 2,
+      "round_id": 3,
+      "visual_match": 17,
+      "html_structure": 18,
+      "css_quality": 18,
+      "responsiveness": 17,
+      "speed": 18,
+      "penalty": 2,
+      "total_score": 86,
+      "comment": ""
+    },
+    {
+      "id": 13,
+      "participant_id": 3,
+      "round_id": 3,
+      "visual_match": 17,
+      "html_structure": 17,
+      "css_quality": 17,
+      "responsiveness": 18,
+      "speed": 17,
+      "penalty": 1,
+      "total_score": 85,
+      "comment": ""
+    },
+    {
+      "id": 14,
+      "participant_id": 4,
+      "round_id": 3,
+      "visual_match": 15,
+      "html_structure": 15,
+      "css_quality": 14,
+      "responsiveness": 15,
+      "speed": 14,
+      "penalty": 1,
+      "total_score": 72,
+      "comment": ""
+    },
+    {
+      "id": 15,
+      "participant_id": 7,
+      "round_id": 3,
+      "visual_match": 16,
+      "html_structure": 15,
+      "css_quality": 15,
+      "responsiveness": 16,
+      "speed": 15,
+      "penalty": 1,
+      "total_score": 76,
+      "comment": ""
+    },
+    {
+      "id": 16,
+      "participant_id": 12,
+      "round_id": 3,
+      "visual_match": 13,
+      "html_structure": 14,
+      "css_quality": 13,
+      "responsiveness": 14,
+      "speed": 14,
+      "penalty": 0,
+      "total_score": 68,
+      "comment": ""
+    }
+  ],
+  "settings": {},
+  "current_language": "uk",
+  "current_theme": "Dark Arena"
+}
