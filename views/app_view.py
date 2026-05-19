@@ -345,8 +345,7 @@ class AppView:
         self._t = translator or (lambda key: key)
         self.root.title(self._t("app.title"))
         self.root.minsize(MIN_WIDTH, MIN_HEIGHT)
-
-        self._center_window(WINDOW_WIDTH, WINDOW_HEIGHT)
+        self.root.geometry(f"{WINDOW_WIDTH}x{WINDOW_HEIGHT}")
 
         self.theme_menu_var = tk.StringVar()
         self.language_menu_var = tk.StringVar()
@@ -386,12 +385,17 @@ class AppView:
         self.notebook.add(self.leaderboard_view, text=self._t("tabs.leaderboard"))
         self.notebook.add(self.settings_view, text=self._t("tabs.settings"))
 
+        # Center only after the full UI (including menu/tabs) is built.
+        self.root.after_idle(lambda: self._center_window(WINDOW_WIDTH, WINDOW_HEIGHT))
+
     def _center_window(self, width: int, height: int) -> None:
         self.root.update_idletasks()
         screen_width = self.root.winfo_screenwidth()
         screen_height = self.root.winfo_screenheight()
-        x = max((screen_width - width) // 2, 0)
-        y = max((screen_height - height) // 2, 0)
+        x_offset = 0
+        x = max((screen_width - width) // 2 + x_offset, 0)
+        y_offset = 35
+        y = max((screen_height - height) // 2 - y_offset, 0)
         self.root.geometry(f"{width}x{height}+{x}+{y}")
 
     def bind_shortcuts(self, on_save, on_open, on_new, on_delete_selected) -> None:
