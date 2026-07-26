@@ -1,1 +1,10 @@
 Coursework.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
